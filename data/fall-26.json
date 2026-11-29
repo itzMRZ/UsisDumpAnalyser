@@ -173,7 +173,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 31,
+    "consumedSeat": 30,
     "courseCode": "ECO101",
     "courseCredit": 3,
     "courseId": 1527,
@@ -444,7 +444,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 37,
-    "consumedSeat": 37,
+    "consumedSeat": 36,
     "courseCode": "MKT301",
     "courseCredit": 3,
     "courseId": 878,
@@ -5491,7 +5491,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 36,
-    "consumedSeat": 34,
+    "consumedSeat": 33,
     "courseCode": "CSE350",
     "courseCredit": 3,
     "courseId": 259,
@@ -15174,7 +15174,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 40,
+    "consumedSeat": 39,
     "courseCode": "ENG327",
     "courseCredit": 3,
     "courseId": 624,
@@ -20021,7 +20021,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 26,
-    "consumedSeat": 25,
+    "consumedSeat": 24,
     "courseCode": "ENG102",
     "courseCredit": 3,
     "courseId": 1509,
@@ -24881,7 +24881,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 37,
+    "consumedSeat": 36,
     "courseCode": "ENG333",
     "courseCredit": 3,
     "courseId": 1556,
@@ -51989,7 +51989,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 42,
+    "consumedSeat": 41,
     "courseCode": "STA201",
     "courseCredit": 3,
     "courseId": 1540,
@@ -55724,7 +55724,7 @@
     "courseCredit": 1,
     "courseId": 1679,
     "courseType": "LAB",
-    "faculties": "AAAK",
+    "faculties": "JJL",
     "parentSectionId": null,
     "roomName": "11H-44L",
     "roomNumber": "11H-44L",
@@ -68653,7 +68653,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 38,
+    "consumedSeat": 37,
     "courseCode": "ENG221",
     "courseCredit": 3,
     "courseId": 1204,
@@ -70710,7 +70710,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 37,
-    "consumedSeat": 32,
+    "consumedSeat": 31,
     "courseCode": "BUS209",
     "courseCredit": 3,
     "courseId": 1808,
@@ -73117,7 +73117,7 @@
     ],
     "labSectionId": 190874,
     "labCourseCode": "EEE103L",
-    "labFaculties": "ASYD,JJL",
+    "labFaculties": "ASYD",
     "labName": "COMPUTER PROGRAMMING LABORATORY",
     "labRoomName": "11F-39L",
     "preRegLabSchedule": "SUNDAY(11:00 AM-1:50 PM-11F-39L)",
@@ -80172,59 +80172,6 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 28,
-    "courseCode": "ENG367",
-    "courseCredit": 3,
-    "courseId": 1469,
-    "courseType": "THEORY",
-    "faculties": "FAZ",
-    "parentSectionId": null,
-    "roomName": "08B-07C",
-    "roomNumber": "08B-07C",
-    "sectionId": 190718,
-    "sectionName": "01",
-    "sectionSchedule": {
-      "classPairId": 2,
-      "classSlotId": 13093,
-      "finalExamDate": "2027-01-10",
-      "finalExamStartTime": "11:00:00",
-      "finalExamEndTime": "13:00:00",
-      "midExamDate": "2026-11-24",
-      "midExamStartTime": "11:00:00",
-      "midExamEndTime": "13:00:00",
-      "finalExamDetail": "Sunday, January 10, 2027 11:00 AM - 1:00 PM",
-      "midExamDetail": "Tuesday, November 24, 2026 11:00 AM - 1:00 PM",
-      "classStartDate": "2026-10-03",
-      "classEndDate": "2027-01-04",
-      "classSchedules": [
-        {
-          "startTime": "12:30:00",
-          "endTime": "13:50:00",
-          "day": "SUNDAY"
-        },
-        {
-          "startTime": "12:30:00",
-          "endTime": "13:50:00",
-          "day": "TUESDAY"
-        }
-      ]
-    },
-    "sectionType": "OTHER",
-    "semesterSessionId": 20263,
-    "courseName": "ENGLISH WRITING AND BRITISH COLONIALISM",
-    "prerequisiteCourses": "(ENG301)",
-    "labSchedules": null,
-    "labSectionId": null,
-    "labCourseCode": null,
-    "labFaculties": null,
-    "labName": null,
-    "labRoomName": null,
-    "preRegLabSchedule": null,
-    "preRegSchedule": "SUNDAY(12:30 PM-1:50 PM-08B-07C)\nTUESDAY(12:30 PM-1:50 PM-08B-07C)"
-  },
-  {
-    "academicDegree": "UNDERGRADUATE",
-    "capacity": 40,
     "consumedSeat": 39,
     "courseCode": "BTE203",
     "courseCredit": 3,
@@ -82274,6 +82221,59 @@
     "labRoomName": null,
     "preRegLabSchedule": null,
     "preRegSchedule": "MONDAY(2:00 PM-3:20 PM-10A-05C)\nWEDNESDAY(2:00 PM-3:20 PM-10A-05C)"
+  },
+  {
+    "academicDegree": "UNDERGRADUATE",
+    "capacity": 40,
+    "consumedSeat": 27,
+    "courseCode": "ENG367",
+    "courseCredit": 3,
+    "courseId": 1469,
+    "courseType": "THEORY",
+    "faculties": "FAZ",
+    "parentSectionId": null,
+    "roomName": "08B-07C",
+    "roomNumber": "08B-07C",
+    "sectionId": 190718,
+    "sectionName": "01",
+    "sectionSchedule": {
+      "classPairId": 2,
+      "classSlotId": 13093,
+      "finalExamDate": "2027-01-10",
+      "finalExamStartTime": "11:00:00",
+      "finalExamEndTime": "13:00:00",
+      "midExamDate": "2026-11-24",
+      "midExamStartTime": "11:00:00",
+      "midExamEndTime": "13:00:00",
+      "finalExamDetail": "Sunday, January 10, 2027 11:00 AM - 1:00 PM",
+      "midExamDetail": "Tuesday, November 24, 2026 11:00 AM - 1:00 PM",
+      "classStartDate": "2026-10-03",
+      "classEndDate": "2027-01-04",
+      "classSchedules": [
+        {
+          "startTime": "12:30:00",
+          "endTime": "13:50:00",
+          "day": "SUNDAY"
+        },
+        {
+          "startTime": "12:30:00",
+          "endTime": "13:50:00",
+          "day": "TUESDAY"
+        }
+      ]
+    },
+    "sectionType": "OTHER",
+    "semesterSessionId": 20263,
+    "courseName": "ENGLISH WRITING AND BRITISH COLONIALISM",
+    "prerequisiteCourses": "(ENG301)",
+    "labSchedules": null,
+    "labSectionId": null,
+    "labCourseCode": null,
+    "labFaculties": null,
+    "labName": null,
+    "labRoomName": null,
+    "preRegLabSchedule": null,
+    "preRegSchedule": "SUNDAY(12:30 PM-1:50 PM-08B-07C)\nTUESDAY(12:30 PM-1:50 PM-08B-07C)"
   },
   {
     "academicDegree": "UNDERGRADUATE",
@@ -95098,7 +95098,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 37,
-    "consumedSeat": 36,
+    "consumedSeat": 35,
     "courseCode": "ACT202",
     "courseCredit": 3,
     "courseId": 1000,
@@ -97139,7 +97139,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 39,
+    "consumedSeat": 38,
     "courseCode": "ECO101",
     "courseCredit": 3,
     "courseId": 1527,
@@ -100251,7 +100251,7 @@
     "courseCredit": 1,
     "courseId": 1693,
     "courseType": "LAB",
-    "faculties": "AAAK",
+    "faculties": "IAA",
     "parentSectionId": null,
     "roomName": "11H-45L",
     "roomNumber": "11H-45L",
@@ -103343,7 +103343,7 @@
     "courseCredit": 1,
     "courseId": 1679,
     "courseType": "LAB",
-    "faculties": "AAAK",
+    "faculties": "SRAR",
     "parentSectionId": null,
     "roomName": "11H-44L",
     "roomNumber": "11H-44L",
@@ -107072,7 +107072,7 @@
     "courseCredit": 1,
     "courseId": 1690,
     "courseType": "LAB",
-    "faculties": "AAAK",
+    "faculties": "IAA",
     "parentSectionId": null,
     "roomName": "11H-45L",
     "roomNumber": "11H-45L",
