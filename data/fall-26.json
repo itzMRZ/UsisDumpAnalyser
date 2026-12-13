@@ -3437,59 +3437,6 @@
   },
   {
     "academicDegree": "UNDERGRADUATE",
-    "capacity": 35,
-    "consumedSeat": 32,
-    "courseCode": "LAW203",
-    "courseCredit": 3,
-    "courseId": 38,
-    "courseType": "THEORY",
-    "faculties": "KSM",
-    "parentSectionId": null,
-    "roomName": "09C-16T",
-    "roomNumber": "09C-16T",
-    "sectionId": 189042,
-    "sectionName": "02",
-    "sectionSchedule": {
-      "classPairId": null,
-      "classSlotId": null,
-      "midExamDate": "2026-11-07",
-      "classEndDate": "2026-12-27",
-      "finalExamDate": "2026-12-31",
-      "midExamDetail": "Nov 7, 2026 11:00 AM - 1:00 PM",
-      "classSchedules": [
-        {
-          "day": "SUNDAY",
-          "endTime": "12:20:00",
-          "startTime": "11:00:00"
-        },
-        {
-          "day": "TUESDAY",
-          "endTime": "12:20:00",
-          "startTime": "11:00:00"
-        }
-      ],
-      "classStartDate": "2026-09-12",
-      "midExamEndTime": "13:00:00",
-      "finalExamDetail": "Dec 31, 2026 11:00 AM - 1:00 PM",
-      "finalExamEndTime": "13:00:00",
-      "midExamStartTime": "11:00:00",
-      "finalExamStartTime": "11:00:00"
-    },
-    "sectionType": "OTHER",
-    "semesterSessionId": 20263,
-    "courseName": "PROPERTY LAW AND TRANSFER",
-    "prerequisiteCourses": "(LAW102 AND LAW104)",
-    "labSchedules": null,
-    "labSectionId": null,
-    "labCourseCode": null,
-    "labFaculties": null,
-    "labName": null,
-    "labRoomName": null,
-    "preRegLabSchedule": null,
-    "preRegSchedule": "SUNDAY(11:00 AM-12:20 PM-09C-16T)\nTUESDAY(11:00 AM-12:20 PM-09C-16T)"
-  },
-  {
-    "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
     "consumedSeat": 39,
     "courseCode": "PSY101",
@@ -4440,6 +4387,59 @@
     "labRoomName": null,
     "preRegLabSchedule": null,
     "preRegSchedule": "FRIDAY(2:00 PM-4:50 PM-UB0000)"
+  },
+  {
+    "academicDegree": "UNDERGRADUATE",
+    "capacity": 35,
+    "consumedSeat": 32,
+    "courseCode": "LAW203",
+    "courseCredit": 3,
+    "courseId": 38,
+    "courseType": "THEORY",
+    "faculties": "KSM",
+    "parentSectionId": null,
+    "roomName": "09C-16T",
+    "roomNumber": "09C-16T",
+    "sectionId": 189042,
+    "sectionName": "02",
+    "sectionSchedule": {
+      "classPairId": null,
+      "classSlotId": null,
+      "midExamDate": "2026-11-07",
+      "classEndDate": "2026-12-27",
+      "finalExamDate": "2026-12-31",
+      "midExamDetail": "Nov 7, 2026 11:00 AM - 1:00 PM",
+      "classSchedules": [
+        {
+          "day": "SUNDAY",
+          "endTime": "12:20:00",
+          "startTime": "11:00:00"
+        },
+        {
+          "day": "TUESDAY",
+          "endTime": "12:20:00",
+          "startTime": "11:00:00"
+        }
+      ],
+      "classStartDate": "2026-09-12",
+      "midExamEndTime": "13:00:00",
+      "finalExamDetail": "Dec 31, 2026 11:00 AM - 1:00 PM",
+      "finalExamEndTime": "13:00:00",
+      "midExamStartTime": "11:00:00",
+      "finalExamStartTime": "11:00:00"
+    },
+    "sectionType": "OTHER",
+    "semesterSessionId": 20263,
+    "courseName": "PROPERTY LAW AND TRANSFER",
+    "prerequisiteCourses": "(LAW102 AND LAW104)",
+    "labSchedules": null,
+    "labSectionId": null,
+    "labCourseCode": null,
+    "labFaculties": null,
+    "labName": null,
+    "labRoomName": null,
+    "preRegLabSchedule": null,
+    "preRegSchedule": "SUNDAY(11:00 AM-12:20 PM-09C-16T)\nTUESDAY(11:00 AM-12:20 PM-09C-16T)"
   },
   {
     "academicDegree": "UNDERGRADUATE",
@@ -33594,7 +33594,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 33,
-    "consumedSeat": 33,
+    "consumedSeat": 32,
     "courseCode": "ENG101",
     "courseCredit": 3,
     "courseId": 1503,
@@ -34566,7 +34566,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 37,
+    "consumedSeat": 36,
     "courseCode": "ENG115",
     "courseCredit": 3,
     "courseId": 446,
@@ -36113,7 +36113,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 44,
+    "consumedSeat": 43,
     "courseCode": "MAT120",
     "courseCredit": 3,
     "courseId": 865,
@@ -36225,7 +36225,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 41,
+    "consumedSeat": 40,
     "courseCode": "MAT216",
     "courseCredit": 3,
     "courseId": 1362,
@@ -39495,7 +39495,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 40,
+    "consumedSeat": 39,
     "courseCode": "STA201",
     "courseCredit": 3,
     "courseId": 1540,
@@ -48217,7 +48217,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 37,
+    "consumedSeat": 36,
     "courseCode": "ENG113",
     "courseCredit": 3,
     "courseId": 303,
@@ -54985,7 +54985,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 41,
+    "consumedSeat": 40,
     "courseCode": "MAT092",
     "courseCredit": 0,
     "courseId": 1819,
@@ -66996,7 +66996,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 36,
-    "consumedSeat": 36,
+    "consumedSeat": 35,
     "courseCode": "CSE250",
     "courseCredit": 3,
     "courseId": 1670,
@@ -71065,7 +71065,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 38,
-    "consumedSeat": 38,
+    "consumedSeat": 37,
     "courseCode": "CSE110",
     "courseCredit": 3,
     "courseId": 1510,
@@ -74417,7 +74417,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 38,
-    "consumedSeat": 38,
+    "consumedSeat": 37,
     "courseCode": "CSE230",
     "courseCredit": 3,
     "courseId": 1128,
@@ -81129,7 +81129,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 26,
-    "consumedSeat": 25,
+    "consumedSeat": 24,
     "courseCode": "ENG102",
     "courseCredit": 3,
     "courseId": 1509,
@@ -85526,7 +85526,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 38,
-    "consumedSeat": 38,
+    "consumedSeat": 37,
     "courseCode": "CSE320",
     "courseCredit": 3,
     "courseId": 1326,
@@ -95567,7 +95567,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 38,
-    "consumedSeat": 38,
+    "consumedSeat": 37,
     "courseCode": "CSE221",
     "courseCredit": 3,
     "courseId": 2127,
@@ -103850,7 +103850,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 31,
+    "consumedSeat": 30,
     "courseCode": "GSC110",
     "courseCredit": 3,
     "courseId": 2692,
@@ -111084,7 +111084,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 38,
-    "consumedSeat": 37,
+    "consumedSeat": 36,
     "courseCode": "CSE110",
     "courseCredit": 3,
     "courseId": 1510,
