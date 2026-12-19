@@ -10,12 +10,19 @@ const CONFIG = {
     statusUrl: 'https://connect-cdn.itzmrz.xyz/status.json',
     semesters: [
       {
+        id: 'spring27',
+        name: 'Spring 2027',
+        file: 'data/spring-27.json',
+        year: '2027',
+        dataFormat: 'spring25',
+        isCurrent: true
+      },
+      {
         id: 'fall26',
         name: 'Fall 2026',
         file: 'data/fall-26.json',
         year: '2026',
-        dataFormat: 'spring25',
-        isCurrent: true
+        dataFormat: 'spring25'
       },
       {
         id: 'summer26',
