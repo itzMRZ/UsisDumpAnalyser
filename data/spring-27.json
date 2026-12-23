@@ -645,8 +645,8 @@
     "courseType": "THEORY",
     "faculties": "TBA",
     "parentSectionId": null,
-    "roomName": "09G-29C",
-    "roomNumber": "09G-29C",
+    "roomName": "AN1-09C",
+    "roomNumber": "AN1-09C",
     "sectionId": 193031,
     "sectionName": "15",
     "sectionSchedule": {
@@ -686,7 +686,7 @@
     "labName": null,
     "labRoomName": null,
     "preRegLabSchedule": null,
-    "preRegSchedule": "MONDAY(8:00 AM-9:20 AM-09G-29C)\nWEDNESDAY(8:00 AM-9:20 AM-09G-29C)"
+    "preRegSchedule": "MONDAY(8:00 AM-9:20 AM-AN1-09C)\nWEDNESDAY(8:00 AM-9:20 AM-AN1-09C)"
   },
   {
     "academicDegree": "UNDERGRADUATE",
@@ -1847,7 +1847,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 30,
+    "consumedSeat": 32,
     "courseCode": "LAW403",
     "courseCredit": 3,
     "courseId": 1060,
@@ -2001,7 +2001,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 8,
+    "consumedSeat": 9,
     "courseCode": "MAT324",
     "courseCredit": 3,
     "courseId": 1649,
@@ -2160,7 +2160,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 12,
+    "consumedSeat": 13,
     "courseCode": "ECO101",
     "courseCredit": 3,
     "courseId": 1527,
@@ -2266,7 +2266,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 30,
+    "consumedSeat": 36,
     "courseCode": "ARC411",
     "courseCredit": 1.5,
     "courseId": 570,
@@ -2314,7 +2314,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 26,
+    "consumedSeat": 32,
     "courseCode": "EEE345",
     "courseCredit": 2,
     "courseId": 64,
@@ -3094,7 +3094,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 28,
+    "consumedSeat": 29,
     "courseCode": "ECO324",
     "courseCredit": 3,
     "courseId": 1406,
@@ -3412,7 +3412,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 20,
+    "consumedSeat": 24,
     "courseCode": "LAW306",
     "courseCredit": 3,
     "courseId": 467,
@@ -3677,7 +3677,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 24,
+    "consumedSeat": 26,
     "courseCode": "ARC393",
     "courseCredit": 2,
     "courseId": 700,
@@ -3995,7 +3995,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 30,
-    "consumedSeat": 29,
+    "consumedSeat": 30,
     "courseCode": "PSY101",
     "courseCredit": 3,
     "courseId": 1526,
@@ -4207,7 +4207,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 4,
+    "consumedSeat": 5,
     "courseCode": "MAT325",
     "courseCredit": 3,
     "courseId": 184,
@@ -5216,8 +5216,8 @@
     "courseType": "THEORY",
     "faculties": "TBA",
     "parentSectionId": null,
-    "roomName": "AN1-09C",
-    "roomNumber": "AN1-09C",
+    "roomName": "09G-29C",
+    "roomNumber": "09G-29C",
     "sectionId": 192976,
     "sectionName": "21",
     "sectionSchedule": {
@@ -5257,12 +5257,12 @@
     "labName": null,
     "labRoomName": null,
     "preRegLabSchedule": null,
-    "preRegSchedule": "MONDAY(8:00 AM-9:20 AM-AN1-09C)\nWEDNESDAY(8:00 AM-9:20 AM-AN1-09C)"
+    "preRegSchedule": "MONDAY(8:00 AM-9:20 AM-09G-29C)\nWEDNESDAY(8:00 AM-9:20 AM-09G-29C)"
   },
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 30,
-    "consumedSeat": 6,
+    "consumedSeat": 7,
     "courseCode": "HUM101",
     "courseCredit": 3,
     "courseId": 1097,
@@ -6216,7 +6216,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 32,
+    "consumedSeat": 37,
     "courseCode": "ARC311",
     "courseCredit": 1.5,
     "courseId": 437,
@@ -6370,7 +6370,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 17,
+    "consumedSeat": 18,
     "courseCode": "CHE101",
     "courseCredit": 3,
     "courseId": 1532,
@@ -7065,7 +7065,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 37,
-    "consumedSeat": 17,
+    "consumedSeat": 18,
     "courseCode": "ACT423",
     "courseCredit": 3,
     "courseId": 1010,
@@ -7224,7 +7224,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 37,
-    "consumedSeat": 35,
+    "consumedSeat": 36,
     "courseCode": "BUS201",
     "courseCredit": 3,
     "courseId": 2025,
@@ -7595,7 +7595,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 37,
-    "consumedSeat": 17,
+    "consumedSeat": 18,
     "courseCode": "BUS209",
     "courseCredit": 3,
     "courseId": 1808,
@@ -8072,7 +8072,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 37,
-    "consumedSeat": 32,
+    "consumedSeat": 33,
     "courseCode": "BUS301",
     "courseCredit": 3,
     "courseId": 1001,
@@ -8491,7 +8491,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 37,
-    "consumedSeat": 37,
+    "consumedSeat": 36,
     "courseCode": "BUS301",
     "courseCredit": 3,
     "courseId": 1001,
@@ -8862,7 +8862,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 37,
-    "consumedSeat": 34,
+    "consumedSeat": 36,
     "courseCode": "FIN421",
     "courseCredit": 3,
     "courseId": 2038,
@@ -9074,7 +9074,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 37,
-    "consumedSeat": 35,
+    "consumedSeat": 36,
     "courseCode": "FIN421",
     "courseCredit": 3,
     "courseId": 2038,
@@ -9392,7 +9392,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 37,
-    "consumedSeat": 32,
+    "consumedSeat": 34,
     "courseCode": "MGT425",
     "courseCredit": 3,
     "courseId": 1372,
@@ -9710,7 +9710,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 37,
-    "consumedSeat": 36,
+    "consumedSeat": 37,
     "courseCode": "MGT480",
     "courseCredit": 3,
     "courseId": 2019,
@@ -9763,7 +9763,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 37,
-    "consumedSeat": 37,
+    "consumedSeat": 36,
     "courseCode": "MGT480",
     "courseCredit": 3,
     "courseId": 2019,
@@ -9869,7 +9869,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 35,
-    "consumedSeat": 18,
+    "consumedSeat": 19,
     "courseCode": "MIS444",
     "courseCredit": 3,
     "courseId": 2478,
@@ -10293,7 +10293,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 37,
-    "consumedSeat": 26,
+    "consumedSeat": 29,
     "courseCode": "MKT428",
     "courseCredit": 3,
     "courseId": 936,
@@ -10452,7 +10452,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 37,
-    "consumedSeat": 37,
+    "consumedSeat": 36,
     "courseCode": "MSC301",
     "courseCredit": 3,
     "courseId": 2483,
@@ -11041,7 +11041,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 3,
+    "consumedSeat": 5,
     "courseCode": "PHY302",
     "courseCredit": 3,
     "courseId": 1274,
@@ -11583,7 +11583,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 22,
+    "consumedSeat": 23,
     "courseCode": "PHY112",
     "courseCredit": 3,
     "courseId": 644,
@@ -11860,7 +11860,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 34,
+    "consumedSeat": 35,
     "courseCode": "ECO309",
     "courseCredit": 3,
     "courseId": 1478,
@@ -12072,7 +12072,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 13,
+    "consumedSeat": 14,
     "courseCode": "ENG115",
     "courseCredit": 3,
     "courseId": 446,
@@ -12178,7 +12178,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 2,
+    "consumedSeat": 3,
     "courseCode": "HST305",
     "courseCredit": 3,
     "courseId": 1731,
@@ -12390,7 +12390,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 30,
-    "consumedSeat": 27,
+    "consumedSeat": 28,
     "courseCode": "ENG334",
     "courseCredit": 3,
     "courseId": 1197,
@@ -12443,7 +12443,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 8,
+    "consumedSeat": 10,
     "courseCode": "ENG464",
     "courseCredit": 3,
     "courseId": 1229,
@@ -12592,7 +12592,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 39,
+    "consumedSeat": 40,
     "courseCode": "BTE411",
     "courseCredit": 3,
     "courseId": 806,
@@ -13493,7 +13493,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 37,
-    "consumedSeat": 32,
+    "consumedSeat": 34,
     "courseCode": "BUS221",
     "courseCredit": 3,
     "courseId": 2017,
@@ -13970,7 +13970,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 37,
-    "consumedSeat": 14,
+    "consumedSeat": 15,
     "courseCode": "FIN301",
     "courseCredit": 3,
     "courseId": 2027,
@@ -14023,7 +14023,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 37,
-    "consumedSeat": 36,
+    "consumedSeat": 35,
     "courseCode": "FIN425",
     "courseCredit": 3,
     "courseId": 1042,
@@ -14076,7 +14076,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 37,
-    "consumedSeat": 37,
+    "consumedSeat": 36,
     "courseCode": "FIN441",
     "courseCredit": 3,
     "courseId": 2030,
@@ -14977,7 +14977,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 37,
-    "consumedSeat": 35,
+    "consumedSeat": 36,
     "courseCode": "MSC221",
     "courseCredit": 3,
     "courseId": 1809,
@@ -15030,7 +15030,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 37,
-    "consumedSeat": 37,
+    "consumedSeat": 36,
     "courseCode": "MSC301",
     "courseCredit": 3,
     "courseId": 2483,
@@ -15189,7 +15189,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 34,
-    "consumedSeat": 33,
+    "consumedSeat": 34,
     "courseCode": "MSC436",
     "courseCredit": 3,
     "courseId": 2491,
@@ -15826,7 +15826,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 6,
+    "consumedSeat": 7,
     "courseCode": "ENG343",
     "courseCredit": 3,
     "courseId": 478,
@@ -16038,7 +16038,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 30,
-    "consumedSeat": 17,
+    "consumedSeat": 18,
     "courseCode": "HUM101",
     "courseCredit": 3,
     "courseId": 1097,
@@ -18120,7 +18120,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 38,
-    "consumedSeat": 34,
+    "consumedSeat": 35,
     "courseCode": "CSE330",
     "courseCredit": 3,
     "courseId": 1015,
@@ -18450,7 +18450,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 38,
-    "consumedSeat": 12,
+    "consumedSeat": 14,
     "courseCode": "CSE420",
     "courseCredit": 3,
     "courseId": 445,
@@ -18668,7 +18668,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 38,
-    "consumedSeat": 31,
+    "consumedSeat": 34,
     "courseCode": "CSE341",
     "courseCredit": 3,
     "courseId": 1488,
@@ -19483,7 +19483,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 38,
-    "consumedSeat": 37,
+    "consumedSeat": 38,
     "courseCode": "CSE425",
     "courseCredit": 3,
     "courseId": 611,
@@ -19536,7 +19536,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 38,
-    "consumedSeat": 8,
+    "consumedSeat": 9,
     "courseCode": "CSE425",
     "courseCredit": 3,
     "courseId": 611,
@@ -19589,7 +19589,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 38,
-    "consumedSeat": 37,
+    "consumedSeat": 38,
     "courseCode": "CSE440",
     "courseCredit": 3,
     "courseId": 1779,
@@ -19925,7 +19925,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 38,
-    "consumedSeat": 14,
+    "consumedSeat": 15,
     "courseCode": "CSE471",
     "courseCredit": 3,
     "courseId": 620,
@@ -19984,7 +19984,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 38,
-    "consumedSeat": 37,
+    "consumedSeat": 38,
     "courseCode": "CSE490B",
     "courseCredit": 3,
     "courseId": 2633,
@@ -20043,7 +20043,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 28,
+    "consumedSeat": 29,
     "courseCode": "STA101",
     "courseCredit": 3,
     "courseId": 1003,
@@ -20744,7 +20744,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 38,
-    "consumedSeat": 23,
+    "consumedSeat": 25,
     "courseCode": "CSE321",
     "courseCredit": 3,
     "courseId": 586,
@@ -20921,7 +20921,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 38,
-    "consumedSeat": 30,
+    "consumedSeat": 32,
     "courseCode": "CSE421",
     "courseCredit": 3,
     "courseId": 2051,
@@ -21151,7 +21151,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 38,
-    "consumedSeat": 38,
+    "consumedSeat": 37,
     "courseCode": "CSE340",
     "courseCredit": 3,
     "courseId": 587,
@@ -21529,7 +21529,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 37,
-    "consumedSeat": 4,
+    "consumedSeat": 5,
     "courseCode": "MSC321",
     "courseCredit": 3,
     "courseId": 1737,
@@ -21853,7 +21853,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 4,
+    "consumedSeat": 5,
     "courseCode": "PHY305",
     "courseCredit": 3,
     "courseId": 1656,
@@ -22012,7 +22012,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 11,
+    "consumedSeat": 10,
     "courseCode": "MAT101",
     "courseCredit": 3,
     "courseId": 1535,
@@ -22442,7 +22442,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 39,
+    "consumedSeat": 40,
     "courseCode": "BTE203",
     "courseCredit": 3,
     "courseId": 1330,
@@ -22649,7 +22649,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 25,
+    "consumedSeat": 27,
     "courseCode": "ENG332",
     "courseCredit": 3,
     "courseId": 638,
@@ -22861,7 +22861,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 16,
+    "consumedSeat": 17,
     "courseCode": "BTE406",
     "courseCredit": 3,
     "courseId": 799,
@@ -23073,7 +23073,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 30,
-    "consumedSeat": 28,
+    "consumedSeat": 29,
     "courseCode": "ECO105",
     "courseCredit": 3,
     "courseId": 1641,
@@ -23126,7 +23126,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 30,
-    "consumedSeat": 30,
+    "consumedSeat": 29,
     "courseCode": "HUM101",
     "courseCredit": 3,
     "courseId": 1097,
@@ -23482,7 +23482,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 60,
-    "consumedSeat": 49,
+    "consumedSeat": 50,
     "courseCode": "ENG466",
     "courseCredit": 6,
     "courseId": 1337,
@@ -23789,7 +23789,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 37,
-    "consumedSeat": 16,
+    "consumedSeat": 17,
     "courseCode": "BUS221",
     "courseCredit": 3,
     "courseId": 2017,
@@ -24107,7 +24107,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 37,
-    "consumedSeat": 18,
+    "consumedSeat": 19,
     "courseCode": "FIN201",
     "courseCredit": 3,
     "courseId": 1639,
@@ -24319,7 +24319,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 37,
-    "consumedSeat": 34,
+    "consumedSeat": 37,
     "courseCode": "FIN441",
     "courseCredit": 3,
     "courseId": 2030,
@@ -24372,7 +24372,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 37,
-    "consumedSeat": 19,
+    "consumedSeat": 20,
     "courseCode": "MGT301",
     "courseCredit": 3,
     "courseId": 419,
@@ -24425,7 +24425,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 37,
-    "consumedSeat": 36,
+    "consumedSeat": 37,
     "courseCode": "MGT425",
     "courseCredit": 3,
     "courseId": 1372,
@@ -24531,7 +24531,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 34,
-    "consumedSeat": 15,
+    "consumedSeat": 18,
     "courseCode": "MSC301",
     "courseCredit": 3,
     "courseId": 2483,
@@ -24690,7 +24690,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 34,
-    "consumedSeat": 26,
+    "consumedSeat": 29,
     "courseCode": "MSC301",
     "courseCredit": 3,
     "courseId": 2483,
@@ -24743,7 +24743,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 34,
-    "consumedSeat": 10,
+    "consumedSeat": 11,
     "courseCode": "MSC321",
     "courseCredit": 3,
     "courseId": 1737,
@@ -24796,7 +24796,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 34,
-    "consumedSeat": 24,
+    "consumedSeat": 25,
     "courseCode": "MSC321",
     "courseCredit": 3,
     "courseId": 1737,
@@ -26028,7 +26028,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 36,
-    "consumedSeat": 18,
+    "consumedSeat": 20,
     "courseCode": "CSE260",
     "courseCredit": 3,
     "courseId": 1122,
@@ -26612,7 +26612,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 38,
-    "consumedSeat": 24,
+    "consumedSeat": 25,
     "courseCode": "CSE330",
     "courseCredit": 3,
     "courseId": 1015,
@@ -27007,7 +27007,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 38,
-    "consumedSeat": 23,
+    "consumedSeat": 26,
     "courseCode": "CSE420",
     "courseCredit": 3,
     "courseId": 445,
@@ -27119,7 +27119,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 38,
-    "consumedSeat": 22,
+    "consumedSeat": 28,
     "courseCode": "CSE340",
     "courseCredit": 3,
     "courseId": 587,
@@ -27168,59 +27168,6 @@
     "labRoomName": null,
     "preRegLabSchedule": null,
     "preRegSchedule": "SUNDAY(9:30 AM-10:50 AM-09G-31T)\nTUESDAY(9:30 AM-10:50 AM-09G-31T)"
-  },
-  {
-    "academicDegree": "UNDERGRADUATE",
-    "capacity": 38,
-    "consumedSeat": 20,
-    "courseCode": "CSE340",
-    "courseCredit": 3,
-    "courseId": 587,
-    "courseType": "THEORY",
-    "faculties": "SNT",
-    "parentSectionId": null,
-    "roomName": "09A-06C",
-    "roomNumber": "09A-06C",
-    "sectionId": 193697,
-    "sectionName": "12",
-    "sectionSchedule": {
-      "classPairId": null,
-      "classSlotId": null,
-      "finalExamDate": "2027-05-12",
-      "finalExamStartTime": "11:00:00",
-      "finalExamEndTime": "13:00:00",
-      "midExamDate": "2027-03-24",
-      "midExamStartTime": "11:00:00",
-      "midExamEndTime": "13:00:00",
-      "finalExamDetail": "May 12, 2027 11:00 AM - 1:00 PM",
-      "midExamDetail": "Mar 24, 2027 11:00 AM - 1:00 PM",
-      "classStartDate": "2027-01-26",
-      "classEndDate": "2027-05-04",
-      "classSchedules": [
-        {
-          "startTime": "09:30:00",
-          "endTime": "10:50:00",
-          "day": "SUNDAY"
-        },
-        {
-          "startTime": "09:30:00",
-          "endTime": "10:50:00",
-          "day": "TUESDAY"
-        }
-      ]
-    },
-    "sectionType": "OTHER",
-    "semesterSessionId": 20271,
-    "courseName": "COMPUTER ARCHITECTURE",
-    "prerequisiteCourses": "(CSE260) OR (EEE283) OR (EEE301)",
-    "labSchedules": null,
-    "labSectionId": null,
-    "labCourseCode": null,
-    "labFaculties": null,
-    "labName": null,
-    "labRoomName": null,
-    "preRegLabSchedule": null,
-    "preRegSchedule": "SUNDAY(9:30 AM-10:50 AM-09A-06C)\nTUESDAY(9:30 AM-10:50 AM-09A-06C)"
   },
   {
     "academicDegree": "UNDERGRADUATE",
@@ -27390,7 +27337,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 38,
-    "consumedSeat": 14,
+    "consumedSeat": 16,
     "courseCode": "CSE420",
     "courseCredit": 3,
     "courseId": 445,
@@ -27915,7 +27862,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 38,
-    "consumedSeat": 28,
+    "consumedSeat": 29,
     "courseCode": "CSE370",
     "courseCredit": 3,
     "courseId": 2053,
@@ -28092,7 +28039,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 38,
-    "consumedSeat": 33,
+    "consumedSeat": 34,
     "courseCode": "CSE370",
     "courseCredit": 3,
     "courseId": 2053,
@@ -28505,7 +28452,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 38,
-    "consumedSeat": 5,
+    "consumedSeat": 6,
     "courseCode": "CSE422",
     "courseCredit": 3,
     "courseId": 704,
@@ -28853,7 +28800,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 38,
-    "consumedSeat": 19,
+    "consumedSeat": 23,
     "courseCode": "CSE423",
     "courseCredit": 3,
     "courseId": 646,
@@ -29024,7 +28971,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 38,
-    "consumedSeat": 29,
+    "consumedSeat": 30,
     "courseCode": "CSE426",
     "courseCredit": 3,
     "courseId": 1648,
@@ -29248,7 +29195,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 38,
-    "consumedSeat": 8,
+    "consumedSeat": 9,
     "courseCode": "CSE446",
     "courseCredit": 3,
     "courseId": 1796,
@@ -29472,7 +29419,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 38,
-    "consumedSeat": 23,
+    "consumedSeat": 26,
     "courseCode": "CSE470",
     "courseCredit": 3,
     "courseId": 594,
@@ -29631,7 +29578,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 38,
-    "consumedSeat": 28,
+    "consumedSeat": 29,
     "courseCode": "CSE472",
     "courseCredit": 3,
     "courseId": 621,
@@ -29802,7 +29749,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 12,
+    "consumedSeat": 11,
     "courseCode": "STA101",
     "courseCredit": 3,
     "courseId": 1003,
@@ -30238,7 +30185,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 38,
-    "consumedSeat": 23,
+    "consumedSeat": 24,
     "courseCode": "CSE370",
     "courseCredit": 3,
     "courseId": 2053,
@@ -30398,7 +30345,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 25,
+    "consumedSeat": 28,
     "courseCode": "ECO323",
     "courseCredit": 3,
     "courseId": 370,
@@ -30946,7 +30893,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 38,
-    "consumedSeat": 36,
+    "consumedSeat": 38,
     "courseCode": "CSE422",
     "courseCredit": 3,
     "courseId": 704,
@@ -31005,7 +30952,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 38,
-    "consumedSeat": 25,
+    "consumedSeat": 28,
     "courseCode": "CSE422",
     "courseCredit": 3,
     "courseId": 704,
@@ -31176,7 +31123,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 38,
-    "consumedSeat": 37,
+    "consumedSeat": 38,
     "courseCode": "CSE427",
     "courseCredit": 3,
     "courseId": 612,
@@ -32446,7 +32393,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 36,
-    "consumedSeat": 11,
+    "consumedSeat": 12,
     "courseCode": "CSE260",
     "courseCredit": 3,
     "courseId": 1122,
@@ -32623,7 +32570,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 38,
-    "consumedSeat": 21,
+    "consumedSeat": 22,
     "courseCode": "CSE370",
     "courseCredit": 3,
     "courseId": 2053,
@@ -32772,7 +32719,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 99,
-    "consumedSeat": 42,
+    "consumedSeat": 43,
     "courseCode": "CSE400",
     "courseCredit": 4,
     "courseId": 1139,
@@ -32856,7 +32803,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 99,
-    "consumedSeat": 16,
+    "consumedSeat": 17,
     "courseCode": "CSE400",
     "courseCredit": 4,
     "courseId": 1139,
@@ -32940,7 +32887,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 99,
-    "consumedSeat": 5,
+    "consumedSeat": 6,
     "courseCode": "CSE400",
     "courseCredit": 4,
     "courseId": 1139,
@@ -34402,7 +34349,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 38,
-    "consumedSeat": 38,
+    "consumedSeat": 37,
     "courseCode": "CSE340",
     "courseCredit": 3,
     "courseId": 587,
@@ -34455,7 +34402,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 38,
-    "consumedSeat": 25,
+    "consumedSeat": 28,
     "courseCode": "CSE340",
     "courseCredit": 3,
     "courseId": 587,
@@ -35052,7 +34999,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 32,
-    "consumedSeat": 25,
+    "consumedSeat": 26,
     "courseCode": "EEE221",
     "courseCredit": 3,
     "courseId": 186,
@@ -35403,7 +35350,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 35,
-    "consumedSeat": 21,
+    "consumedSeat": 22,
     "courseCode": "LAW425",
     "courseCredit": 3,
     "courseId": 601,
@@ -36304,7 +36251,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 13,
+    "consumedSeat": 14,
     "courseCode": "ENG490",
     "courseCredit": 3,
     "courseId": 605,
@@ -36463,7 +36410,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 35,
-    "consumedSeat": 34,
+    "consumedSeat": 35,
     "courseCode": "LAW434",
     "courseCredit": 3,
     "courseId": 1323,
@@ -36516,7 +36463,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 35,
-    "consumedSeat": 24,
+    "consumedSeat": 25,
     "courseCode": "LAW447",
     "courseCredit": 3,
     "courseId": 1530,
@@ -36681,7 +36628,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 11,
+    "consumedSeat": 12,
     "courseCode": "MAT101",
     "courseCredit": 3,
     "courseId": 1535,
@@ -36893,7 +36840,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 40,
+    "consumedSeat": 39,
     "courseCode": "ENG332",
     "courseCredit": 3,
     "courseId": 638,
@@ -36999,7 +36946,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 20,
+    "consumedSeat": 21,
     "courseCode": "HST103",
     "courseCredit": 3,
     "courseId": 1515,
@@ -37211,7 +37158,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 7,
+    "consumedSeat": 8,
     "courseCode": "HST103",
     "courseCredit": 3,
     "courseId": 1515,
@@ -37370,7 +37317,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 37,
-    "consumedSeat": 17,
+    "consumedSeat": 18,
     "courseCode": "ACT421",
     "courseCredit": 3,
     "courseId": 2980,
@@ -37953,7 +37900,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 37,
-    "consumedSeat": 34,
+    "consumedSeat": 36,
     "courseCode": "MIS449",
     "courseCredit": 3,
     "courseId": 2480,
@@ -39044,7 +38991,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 38,
-    "consumedSeat": 6,
+    "consumedSeat": 7,
     "courseCode": "CSE423",
     "courseCredit": 3,
     "courseId": 646,
@@ -39156,7 +39103,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 38,
-    "consumedSeat": 16,
+    "consumedSeat": 15,
     "courseCode": "CSE435",
     "courseCredit": 3,
     "courseId": 1729,
@@ -39763,7 +39710,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 38,
-    "consumedSeat": 29,
+    "consumedSeat": 30,
     "courseCode": "CSE471",
     "courseCredit": 3,
     "courseId": 620,
@@ -39822,7 +39769,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 38,
-    "consumedSeat": 26,
+    "consumedSeat": 25,
     "courseCode": "CSE490B",
     "courseCredit": 3,
     "courseId": 2633,
@@ -39881,7 +39828,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 38,
-    "consumedSeat": 31,
+    "consumedSeat": 32,
     "courseCode": "CSE490B",
     "courseCredit": 3,
     "courseId": 2633,
@@ -40834,7 +40781,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 35,
-    "consumedSeat": 28,
+    "consumedSeat": 29,
     "courseCode": "EEE241",
     "courseCredit": 3,
     "courseId": 1145,
@@ -41493,7 +41440,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 35,
-    "consumedSeat": 33,
+    "consumedSeat": 35,
     "courseCode": "EEE305",
     "courseCredit": 3,
     "courseId": 1912,
@@ -43428,7 +43375,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 35,
-    "consumedSeat": 33,
+    "consumedSeat": 34,
     "courseCode": "EEE433",
     "courseCredit": 3,
     "courseId": 1814,
@@ -43848,7 +43795,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 38,
-    "consumedSeat": 34,
+    "consumedSeat": 37,
     "courseCode": "CSE421",
     "courseCredit": 3,
     "courseId": 2051,
@@ -45309,7 +45256,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 31,
+    "consumedSeat": 32,
     "courseCode": "MIC309",
     "courseCredit": 3,
     "courseId": 420,
@@ -45463,7 +45410,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 11,
+    "consumedSeat": 12,
     "courseCode": "MEE344",
     "courseCredit": 2,
     "courseId": 762,
@@ -45993,7 +45940,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 20,
-    "consumedSeat": 8,
+    "consumedSeat": 9,
     "courseCode": "ENG113",
     "courseCredit": 3,
     "courseId": 303,
@@ -46311,7 +46258,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 15,
+    "consumedSeat": 16,
     "courseCode": "ENG110",
     "courseCredit": 3,
     "courseId": 2161,
@@ -46889,7 +46836,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 30,
-    "consumedSeat": 20,
+    "consumedSeat": 23,
     "courseCode": "LAW308",
     "courseCredit": 3,
     "courseId": 1437,
@@ -47313,7 +47260,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 31,
+    "consumedSeat": 34,
     "courseCode": "BTE317",
     "courseCredit": 3,
     "courseId": 836,
@@ -47366,7 +47313,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 30,
-    "consumedSeat": 29,
+    "consumedSeat": 30,
     "courseCode": "ENG103",
     "courseCredit": 3,
     "courseId": 1504,
@@ -47584,7 +47531,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 38,
+    "consumedSeat": 39,
     "courseCode": "ENG205",
     "courseCredit": 3,
     "courseId": 1945,
@@ -48702,7 +48649,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 99,
-    "consumedSeat": 25,
+    "consumedSeat": 26,
     "courseCode": "MIC400",
     "courseCredit": 3,
     "courseId": 1297,
@@ -49588,7 +49535,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 34,
-    "consumedSeat": 33,
+    "consumedSeat": 34,
     "courseCode": "MSC321",
     "courseCredit": 3,
     "courseId": 1737,
@@ -50012,7 +49959,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 6,
+    "consumedSeat": 5,
     "courseCode": "ENV103",
     "courseCredit": 3,
     "courseId": 1533,
@@ -50460,7 +50407,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 38,
-    "consumedSeat": 24,
+    "consumedSeat": 26,
     "courseCode": "CSE221",
     "courseCredit": 3,
     "courseId": 2127,
@@ -50802,7 +50749,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 38,
-    "consumedSeat": 27,
+    "consumedSeat": 29,
     "courseCode": "CSE321",
     "courseCredit": 3,
     "courseId": 586,
@@ -51073,7 +51020,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 38,
-    "consumedSeat": 35,
+    "consumedSeat": 38,
     "courseCode": "CSE340",
     "courseCredit": 3,
     "courseId": 587,
@@ -51126,7 +51073,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 38,
-    "consumedSeat": 32,
+    "consumedSeat": 38,
     "courseCode": "CSE340",
     "courseCredit": 3,
     "courseId": 587,
@@ -51468,7 +51415,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 38,
-    "consumedSeat": 30,
+    "consumedSeat": 32,
     "courseCode": "CSE370",
     "courseCredit": 3,
     "courseId": 2053,
@@ -51645,7 +51592,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 38,
-    "consumedSeat": 37,
+    "consumedSeat": 38,
     "courseCode": "CSE422",
     "courseCredit": 3,
     "courseId": 704,
@@ -51704,7 +51651,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 38,
-    "consumedSeat": 23,
+    "consumedSeat": 25,
     "courseCode": "CSE422",
     "courseCredit": 3,
     "courseId": 704,
@@ -51763,7 +51710,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 38,
-    "consumedSeat": 7,
+    "consumedSeat": 9,
     "courseCode": "CSE423",
     "courseCredit": 3,
     "courseId": 646,
@@ -51822,7 +51769,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 38,
-    "consumedSeat": 18,
+    "consumedSeat": 20,
     "courseCode": "CSE424",
     "courseCredit": 3,
     "courseId": 1266,
@@ -52052,7 +51999,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 38,
-    "consumedSeat": 29,
+    "consumedSeat": 34,
     "courseCode": "CSE471",
     "courseCredit": 3,
     "courseId": 620,
@@ -52170,7 +52117,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 25,
+    "consumedSeat": 27,
     "courseCode": "STA301",
     "courseCredit": 3,
     "courseId": 42,
@@ -52282,7 +52229,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 38,
-    "consumedSeat": 22,
+    "consumedSeat": 23,
     "courseCode": "CSE370",
     "courseCredit": 3,
     "courseId": 2053,
@@ -52606,7 +52553,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 38,
-    "consumedSeat": 33,
+    "consumedSeat": 36,
     "courseCode": "CSE421",
     "courseCredit": 3,
     "courseId": 2051,
@@ -52665,7 +52612,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 38,
-    "consumedSeat": 34,
+    "consumedSeat": 38,
     "courseCode": "CSE423",
     "courseCredit": 3,
     "courseId": 646,
@@ -53426,7 +53373,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 11,
+    "consumedSeat": 12,
     "courseCode": "ARC302",
     "courseCredit": 8,
     "courseId": 572,
@@ -53585,7 +53532,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 27,
+    "consumedSeat": 32,
     "courseCode": "ARC232",
     "courseCredit": 2,
     "courseId": 341,
@@ -53862,7 +53809,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 19,
+    "consumedSeat": 20,
     "courseCode": "BCH202",
     "courseCredit": 3,
     "courseId": 1392,
@@ -54388,7 +54335,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 36,
+    "consumedSeat": 38,
     "courseCode": "MIC300",
     "courseCredit": 3,
     "courseId": 21,
@@ -54600,7 +54547,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 33,
+    "consumedSeat": 35,
     "courseCode": "MIC303",
     "courseCredit": 3,
     "courseId": 1284,
@@ -54706,7 +54653,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 35,
-    "consumedSeat": 34,
+    "consumedSeat": 35,
     "courseCode": "EEE241",
     "courseCredit": 3,
     "courseId": 1145,
@@ -55019,7 +54966,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 35,
+    "consumedSeat": 37,
     "courseCode": "MIC308",
     "courseCredit": 3,
     "courseId": 869,
@@ -55072,7 +55019,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 27,
+    "consumedSeat": 26,
     "courseCode": "MIC309",
     "courseCredit": 3,
     "courseId": 420,
@@ -55428,7 +55375,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 20,
-    "consumedSeat": 18,
+    "consumedSeat": 19,
     "courseCode": "MIC355",
     "courseCredit": 3,
     "courseId": 1189,
@@ -55476,7 +55423,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 18,
-    "consumedSeat": 15,
+    "consumedSeat": 16,
     "courseCode": "EEE305L",
     "courseCredit": 1,
     "courseId": 1895,
@@ -55689,7 +55636,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 23,
+    "consumedSeat": 24,
     "courseCode": "CEE211",
     "courseCredit": 2,
     "courseId": 1319,
@@ -55742,7 +55689,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 28,
+    "consumedSeat": 32,
     "courseCode": "CEE311",
     "courseCredit": 2,
     "courseId": 608,
@@ -55901,7 +55848,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 11,
+    "consumedSeat": 12,
     "courseCode": "CEE312",
     "courseCredit": 2,
     "courseId": 998,
@@ -58228,7 +58175,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 75,
-    "consumedSeat": 56,
+    "consumedSeat": 58,
     "courseCode": "EEE499P",
     "courseCredit": 1,
     "courseId": 1812,
@@ -58736,7 +58683,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 18,
+    "consumedSeat": 20,
     "courseCode": "ARC225",
     "courseCredit": 2,
     "courseId": 888,
@@ -59066,7 +59013,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 6,
+    "consumedSeat": 7,
     "courseCode": "PHY306",
     "courseCredit": 3,
     "courseId": 1290,
@@ -60128,7 +60075,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 10,
+    "consumedSeat": 12,
     "courseCode": "MAT215",
     "courseCredit": 3,
     "courseId": 1361,
@@ -60658,7 +60605,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 11,
+    "consumedSeat": 17,
     "courseCode": "ANT101",
     "courseCredit": 3,
     "courseId": 1522,
@@ -61135,7 +61082,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 21,
+    "consumedSeat": 22,
     "courseCode": "ECO102",
     "courseCredit": 3,
     "courseId": 1528,
@@ -62073,7 +62020,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 36,
-    "consumedSeat": 32,
+    "consumedSeat": 34,
     "courseCode": "CSE350",
     "courseCredit": 3,
     "courseId": 259,
@@ -62698,7 +62645,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 38,
-    "consumedSeat": 16,
+    "consumedSeat": 17,
     "courseCode": "CSE428",
     "courseCredit": 3,
     "courseId": 613,
@@ -62757,7 +62704,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 38,
-    "consumedSeat": 7,
+    "consumedSeat": 9,
     "courseCode": "CSE422",
     "courseCredit": 3,
     "courseId": 704,
@@ -62975,7 +62922,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 26,
+    "consumedSeat": 27,
     "courseCode": "ECO303",
     "courseCredit": 3,
     "courseId": 689,
@@ -63028,7 +62975,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 29,
+    "consumedSeat": 30,
     "courseCode": "ECO309",
     "courseCredit": 3,
     "courseId": 1478,
@@ -63081,7 +63028,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 38,
-    "consumedSeat": 1,
+    "consumedSeat": 2,
     "courseCode": "CSE402",
     "courseCredit": 3,
     "courseId": 2453,
@@ -63241,7 +63188,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 38,
-    "consumedSeat": 0,
+    "consumedSeat": 1,
     "courseCode": "CSE481",
     "courseCredit": 3,
     "courseId": 1728,
@@ -63342,7 +63289,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 29,
+    "consumedSeat": 28,
     "courseCode": "BIO101",
     "courseCredit": 3,
     "courseId": 1720,
@@ -63395,7 +63342,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 36,
+    "consumedSeat": 40,
     "courseCode": "MIC401",
     "courseCredit": 3,
     "courseId": 661,
@@ -64256,7 +64203,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 4,
-    "consumedSeat": 0,
+    "consumedSeat": 1,
     "courseCode": "BUS232",
     "courseCredit": 3,
     "courseId": 2960,
@@ -65171,7 +65118,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 35,
+    "consumedSeat": 37,
     "courseCode": "CHE101",
     "courseCredit": 3,
     "courseId": 1532,
@@ -65373,7 +65320,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 20,
-    "consumedSeat": 19,
+    "consumedSeat": 20,
     "courseCode": "BTE155",
     "courseCredit": 3,
     "courseId": 848,
@@ -67171,7 +67118,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 30,
-    "consumedSeat": 1,
+    "consumedSeat": 2,
     "courseCode": "CHN101",
     "courseCredit": 3,
     "courseId": 2978,
@@ -68101,7 +68048,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 30,
-    "consumedSeat": 18,
+    "consumedSeat": 17,
     "courseCode": "ACT429",
     "courseCredit": 3,
     "courseId": 2157,
@@ -68525,7 +68472,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 37,
-    "consumedSeat": 28,
+    "consumedSeat": 29,
     "courseCode": "FIN301",
     "courseCredit": 3,
     "courseId": 2027,
@@ -69609,7 +69556,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 38,
-    "consumedSeat": 21,
+    "consumedSeat": 19,
     "courseCode": "CSE360",
     "courseCredit": 3,
     "courseId": 424,
@@ -70274,7 +70221,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 38,
-    "consumedSeat": 21,
+    "consumedSeat": 23,
     "courseCode": "CSE471",
     "courseCredit": 3,
     "courseId": 620,
@@ -70669,7 +70616,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 35,
+    "consumedSeat": 39,
     "courseCode": "ECO308",
     "courseCredit": 3,
     "courseId": 1395,
@@ -71353,7 +71300,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 39,
+    "consumedSeat": 40,
     "courseCode": "MAT215",
     "courseCredit": 3,
     "courseId": 1361,
@@ -71949,7 +71896,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 19,
-    "consumedSeat": 17,
+    "consumedSeat": 18,
     "courseCode": "EEE305L",
     "courseCredit": 1,
     "courseId": 1895,
@@ -72733,7 +72680,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 35,
+    "consumedSeat": 36,
     "courseCode": "MAT215",
     "courseCredit": 3,
     "courseId": 1361,
@@ -72965,7 +72912,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 38,
+    "consumedSeat": 39,
     "courseCode": "BCH202",
     "courseCredit": 3,
     "courseId": 1392,
@@ -73124,7 +73071,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 27,
+    "consumedSeat": 28,
     "courseCode": "SOC101",
     "courseCredit": 3,
     "courseId": 1523,
@@ -73295,7 +73242,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 19,
+    "consumedSeat": 20,
     "courseCode": "PHY201",
     "courseCredit": 3,
     "courseId": 1241,
@@ -74305,7 +74252,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 33,
+    "consumedSeat": 34,
     "courseCode": "ECO310",
     "courseCredit": 3,
     "courseId": 1725,
@@ -74907,7 +74854,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 36,
-    "consumedSeat": 33,
+    "consumedSeat": 34,
     "courseCode": "CSE350",
     "courseCredit": 3,
     "courseId": 259,
@@ -75025,7 +74972,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 36,
-    "consumedSeat": 29,
+    "consumedSeat": 30,
     "courseCode": "CSE350",
     "courseCredit": 3,
     "courseId": 259,
@@ -75084,7 +75031,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 25,
-    "consumedSeat": 23,
+    "consumedSeat": 25,
     "courseCode": "MIC455",
     "courseCredit": 3,
     "courseId": 247,
@@ -75185,7 +75132,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 38,
-    "consumedSeat": 33,
+    "consumedSeat": 36,
     "courseCode": "CSE460",
     "courseCredit": 3,
     "courseId": 1668,
@@ -75244,7 +75191,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 38,
-    "consumedSeat": 37,
+    "consumedSeat": 38,
     "courseCode": "CSE460",
     "courseCredit": 3,
     "courseId": 1668,
@@ -75733,7 +75680,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 34,
+    "consumedSeat": 37,
     "courseCode": "PHY101",
     "courseCredit": 3,
     "courseId": 86,
@@ -76051,7 +75998,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 38,
-    "consumedSeat": 37,
+    "consumedSeat": 38,
     "courseCode": "CSE426",
     "courseCredit": 3,
     "courseId": 1648,
@@ -76487,7 +76434,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 30,
-    "consumedSeat": 25,
+    "consumedSeat": 24,
     "courseCode": "SPN101",
     "courseCredit": 3,
     "courseId": 2971,
@@ -76593,7 +76540,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 35,
-    "consumedSeat": 17,
+    "consumedSeat": 18,
     "courseCode": "MKT433",
     "courseCredit": 3,
     "courseId": 2021,
@@ -77135,7 +77082,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 30,
-    "consumedSeat": 29,
+    "consumedSeat": 30,
     "courseCode": "HUM101",
     "courseCredit": 3,
     "courseId": 1097,
@@ -77506,7 +77453,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 24,
+    "consumedSeat": 26,
     "courseCode": "ENG404",
     "courseCredit": 3,
     "courseId": 511,
@@ -77665,7 +77612,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 37,
-    "consumedSeat": 28,
+    "consumedSeat": 27,
     "courseCode": "MIS449",
     "courseCredit": 3,
     "courseId": 2480,
@@ -77718,7 +77665,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 27,
+    "consumedSeat": 28,
     "courseCode": "ARC291",
     "courseCredit": 2,
     "courseId": 596,
@@ -78161,7 +78108,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 38,
-    "consumedSeat": 18,
+    "consumedSeat": 20,
     "courseCode": "CSE331",
     "courseCredit": 3,
     "courseId": 1146,
@@ -78332,7 +78279,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 38,
-    "consumedSeat": 23,
+    "consumedSeat": 25,
     "courseCode": "CSE360",
     "courseCredit": 3,
     "courseId": 424,
@@ -78509,7 +78456,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 38,
-    "consumedSeat": 26,
+    "consumedSeat": 28,
     "courseCode": "CSE423",
     "courseCredit": 3,
     "courseId": 646,
@@ -78627,7 +78574,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 38,
-    "consumedSeat": 26,
+    "consumedSeat": 27,
     "courseCode": "CSE427",
     "courseCredit": 3,
     "courseId": 612,
@@ -78686,7 +78633,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 38,
-    "consumedSeat": 9,
+    "consumedSeat": 10,
     "courseCode": "CSE447",
     "courseCredit": 3,
     "courseId": 2941,
@@ -79069,7 +79016,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 38,
-    "consumedSeat": 7,
+    "consumedSeat": 9,
     "courseCode": "CSE423",
     "courseCredit": 3,
     "courseId": 646,
@@ -79802,7 +79749,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 35,
-    "consumedSeat": 27,
+    "consumedSeat": 29,
     "courseCode": "EEE309",
     "courseCredit": 3,
     "courseId": 1913,
@@ -80781,7 +80728,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 27,
+    "consumedSeat": 28,
     "courseCode": "MIC310",
     "courseCredit": 3,
     "courseId": 671,
@@ -80935,7 +80882,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 14,
+    "consumedSeat": 15,
     "courseCode": "CEE213",
     "courseCredit": 2,
     "courseId": 759,
@@ -82063,7 +82010,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 2,
-    "consumedSeat": 0,
+    "consumedSeat": 2,
     "courseCode": "ECE359",
     "courseCredit": 3,
     "courseId": 1767,
@@ -82318,7 +82265,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 37,
-    "consumedSeat": 25,
+    "consumedSeat": 26,
     "courseCode": "FIN422",
     "courseCredit": 3,
     "courseId": 1818,
@@ -82371,7 +82318,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 38,
-    "consumedSeat": 5,
+    "consumedSeat": 4,
     "courseCode": "CSE444",
     "courseCredit": 3,
     "courseId": 2944,
@@ -82483,7 +82430,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 30,
-    "consumedSeat": 23,
+    "consumedSeat": 24,
     "courseCode": "LAW308",
     "courseCredit": 3,
     "courseId": 1437,
@@ -82903,7 +82850,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 30,
-    "consumedSeat": 14,
+    "consumedSeat": 15,
     "courseCode": "ENG301",
     "courseCredit": 3,
     "courseId": 1157,
@@ -83174,7 +83121,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 38,
-    "consumedSeat": 38,
+    "consumedSeat": 37,
     "courseCode": "CSE460",
     "courseCredit": 3,
     "courseId": 1668,
@@ -84140,7 +84087,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 37,
-    "consumedSeat": 29,
+    "consumedSeat": 31,
     "courseCode": "MKT421",
     "courseCredit": 3,
     "courseId": 2035,
@@ -84416,7 +84363,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 38,
-    "consumedSeat": 6,
+    "consumedSeat": 7,
     "courseCode": "CSE220",
     "courseCredit": 3,
     "courseId": 2052,
@@ -84634,7 +84581,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 11,
+    "consumedSeat": 13,
     "courseCode": "PHY301",
     "courseCredit": 3,
     "courseId": 1237,
@@ -85011,7 +84958,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 37,
-    "consumedSeat": 22,
+    "consumedSeat": 24,
     "courseCode": "MSC301",
     "courseCredit": 3,
     "courseId": 2483,
@@ -85377,7 +85324,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 38,
-    "consumedSeat": 30,
+    "consumedSeat": 34,
     "courseCode": "CSE331",
     "courseCredit": 3,
     "courseId": 1146,
@@ -86237,7 +86184,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 35,
-    "consumedSeat": 31,
+    "consumedSeat": 33,
     "courseCode": "MIS444",
     "courseCredit": 3,
     "courseId": 2478,
@@ -86833,7 +86780,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 38,
-    "consumedSeat": 37,
+    "consumedSeat": 38,
     "courseCode": "CSE360",
     "courseCredit": 3,
     "courseId": 424,
@@ -87164,7 +87111,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 30,
-    "consumedSeat": 18,
+    "consumedSeat": 19,
     "courseCode": "POL102",
     "courseCredit": 3,
     "courseId": 2013,
@@ -87738,7 +87685,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 3,
+    "consumedSeat": 4,
     "courseCode": "MAT350",
     "courseCredit": 2,
     "courseId": 748,
@@ -88016,7 +87963,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 38,
-    "consumedSeat": 13,
+    "consumedSeat": 14,
     "courseCode": "CSE460",
     "courseCredit": 3,
     "courseId": 1668,
@@ -88276,7 +88223,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 18,
-    "consumedSeat": 0,
+    "consumedSeat": 1,
     "courseCode": "CSE101",
     "courseCredit": 3,
     "courseId": 1505,
@@ -88919,7 +88866,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 38,
-    "consumedSeat": 25,
+    "consumedSeat": 28,
     "courseCode": "CSE101",
     "courseCredit": 3,
     "courseId": 1505,
@@ -88978,7 +88925,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 38,
-    "consumedSeat": 15,
+    "consumedSeat": 16,
     "courseCode": "CSE330",
     "courseCredit": 3,
     "courseId": 1015,
@@ -89450,7 +89397,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 27,
-    "consumedSeat": 26,
+    "consumedSeat": 27,
     "courseCode": "ACT422",
     "courseCredit": 3,
     "courseId": 809,
@@ -90165,7 +90112,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 19,
-    "consumedSeat": 17,
+    "consumedSeat": 18,
     "courseCode": "EEE308L",
     "courseCredit": 1,
     "courseId": 1763,
@@ -90266,7 +90213,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 38,
-    "consumedSeat": 28,
+    "consumedSeat": 33,
     "courseCode": "CSE428",
     "courseCredit": 3,
     "courseId": 613,
@@ -90325,7 +90272,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 38,
-    "consumedSeat": 22,
+    "consumedSeat": 25,
     "courseCode": "CSE330",
     "courseCredit": 3,
     "courseId": 1015,
@@ -90761,7 +90708,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 37,
-    "consumedSeat": 9,
+    "consumedSeat": 10,
     "courseCode": "ACT201",
     "courseCredit": 3,
     "courseId": 1276,
@@ -90814,7 +90761,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 37,
-    "consumedSeat": 29,
+    "consumedSeat": 31,
     "courseCode": "ACT202",
     "courseCredit": 3,
     "courseId": 1000,
@@ -91032,7 +90979,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 38,
-    "consumedSeat": 32,
+    "consumedSeat": 34,
     "courseCode": "CSE370",
     "courseCredit": 3,
     "courseId": 2053,
@@ -91645,7 +91592,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 30,
-    "consumedSeat": 13,
+    "consumedSeat": 14,
     "courseCode": "HUM101",
     "courseCredit": 3,
     "courseId": 1097,
@@ -91852,7 +91799,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 35,
-    "consumedSeat": 22,
+    "consumedSeat": 24,
     "courseCode": "EEE282",
     "courseCredit": 1,
     "courseId": 1699,
@@ -92107,7 +92054,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 37,
-    "consumedSeat": 22,
+    "consumedSeat": 24,
     "courseCode": "MGT423",
     "courseCredit": 3,
     "courseId": 1165,
@@ -92479,7 +92426,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 31,
+    "consumedSeat": 36,
     "courseCode": "LAW401",
     "courseCredit": 3,
     "courseId": 1119,
@@ -92850,7 +92797,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 34,
+    "consumedSeat": 35,
     "courseCode": "ENG312",
     "courseCredit": 3,
     "courseId": 2431,
@@ -92956,7 +92903,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 30,
-    "consumedSeat": 12,
+    "consumedSeat": 15,
     "courseCode": "SPN102",
     "courseCredit": 3,
     "courseId": 2963,
@@ -93163,7 +93110,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 37,
-    "consumedSeat": 36,
+    "consumedSeat": 37,
     "courseCode": "MIS445",
     "courseCredit": 3,
     "courseId": 2479,
@@ -93269,7 +93216,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 38,
-    "consumedSeat": 17,
+    "consumedSeat": 18,
     "courseCode": "CSE101",
     "courseCredit": 3,
     "courseId": 1505,
@@ -93387,7 +93334,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 38,
-    "consumedSeat": 35,
+    "consumedSeat": 38,
     "courseCode": "CSE341",
     "courseCredit": 3,
     "courseId": 1488,
@@ -93665,7 +93612,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 37,
+    "consumedSeat": 39,
     "courseCode": "BIO101",
     "courseCredit": 3,
     "courseId": 1720,
@@ -94190,7 +94137,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 20,
+    "consumedSeat": 21,
     "courseCode": "HST105",
     "courseCredit": 3,
     "courseId": 2940,
@@ -94556,7 +94503,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 37,
-    "consumedSeat": 8,
+    "consumedSeat": 9,
     "courseCode": "FIN201",
     "courseCredit": 3,
     "courseId": 1639,
@@ -96077,7 +96024,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 38,
-    "consumedSeat": 21,
+    "consumedSeat": 23,
     "courseCode": "CSE421",
     "courseCredit": 3,
     "courseId": 2051,
@@ -96566,7 +96513,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 37,
-    "consumedSeat": 29,
+    "consumedSeat": 31,
     "courseCode": "CST333",
     "courseCredit": 3,
     "courseId": 2528,
@@ -96784,7 +96731,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 37,
-    "consumedSeat": 28,
+    "consumedSeat": 31,
     "courseCode": "BUS201",
     "courseCredit": 3,
     "courseId": 2025,
@@ -96943,7 +96890,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 38,
-    "consumedSeat": 17,
+    "consumedSeat": 19,
     "courseCode": "CSE421",
     "courseCredit": 3,
     "courseId": 2051,
@@ -97055,7 +97002,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 30,
-    "consumedSeat": 12,
+    "consumedSeat": 15,
     "courseCode": "JPN101",
     "courseCredit": 3,
     "courseId": 2972,
@@ -97161,7 +97108,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 37,
-    "consumedSeat": 35,
+    "consumedSeat": 37,
     "courseCode": "MIS445",
     "courseCredit": 3,
     "courseId": 2479,
@@ -97214,7 +97161,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 27,
+    "consumedSeat": 30,
     "courseCode": "MKT423",
     "courseCredit": 3,
     "courseId": 516,
@@ -97532,7 +97479,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 39,
+    "consumedSeat": 40,
     "courseCode": "ECO104",
     "courseCredit": 2,
     "courseId": 1546,
@@ -98121,7 +98068,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 27,
+    "consumedSeat": 28,
     "courseCode": "BTE303",
     "courseCredit": 3,
     "courseId": 693,
@@ -98280,7 +98227,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 22,
+    "consumedSeat": 23,
     "courseCode": "BTE304",
     "courseCredit": 3,
     "courseId": 694,
@@ -98651,7 +98598,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 16,
+    "consumedSeat": 17,
     "courseCode": "ENG214",
     "courseCredit": 3,
     "courseId": 619,
@@ -99293,7 +99240,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 37,
-    "consumedSeat": 36,
+    "consumedSeat": 37,
     "courseCode": "MIS443",
     "courseCredit": 3,
     "courseId": 2477,
@@ -99346,7 +99293,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 39,
+    "consumedSeat": 40,
     "courseCode": "ECO102",
     "courseCredit": 3,
     "courseId": 1528,
@@ -99558,7 +99505,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 35,
-    "consumedSeat": 34,
+    "consumedSeat": 35,
     "courseCode": "MKT433",
     "courseCredit": 3,
     "courseId": 2021,
@@ -99830,7 +99777,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 38,
-    "consumedSeat": 17,
+    "consumedSeat": 21,
     "courseCode": "CSE341",
     "courseCredit": 3,
     "courseId": 1488,
@@ -99889,7 +99836,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 38,
-    "consumedSeat": 19,
+    "consumedSeat": 21,
     "courseCode": "CSE420",
     "courseCredit": 3,
     "courseId": 445,
@@ -100007,7 +99954,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 38,
-    "consumedSeat": 27,
+    "consumedSeat": 29,
     "courseCode": "CSE420",
     "courseCredit": 3,
     "courseId": 445,
@@ -100355,7 +100302,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 30,
-    "consumedSeat": 12,
+    "consumedSeat": 13,
     "courseCode": "HUM101",
     "courseCredit": 3,
     "courseId": 1097,
@@ -100520,7 +100467,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 10,
+    "consumedSeat": 11,
     "courseCode": "ARC331",
     "courseCredit": 2,
     "courseId": 574,
@@ -100573,7 +100520,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 38,
-    "consumedSeat": 19,
+    "consumedSeat": 20,
     "courseCode": "CSE490B",
     "courseCredit": 3,
     "courseId": 2633,
@@ -101354,7 +101301,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 27,
+    "consumedSeat": 31,
     "courseCode": "ARC326",
     "courseCredit": 2,
     "courseId": 556,
@@ -101460,7 +101407,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 18,
+    "consumedSeat": 19,
     "courseCode": "ENV103",
     "courseCredit": 3,
     "courseId": 1533,
@@ -101566,7 +101513,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 32,
+    "consumedSeat": 33,
     "courseCode": "PHY101",
     "courseCredit": 3,
     "courseId": 86,
@@ -101672,7 +101619,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 34,
+    "consumedSeat": 35,
     "courseCode": "ECO101",
     "courseCredit": 3,
     "courseId": 1527,
@@ -102114,7 +102061,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 30,
+    "consumedSeat": 32,
     "courseCode": "MIC403",
     "courseCredit": 3,
     "courseId": 2984,
@@ -102385,7 +102332,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 8,
+    "consumedSeat": 9,
     "courseCode": "ECO101",
     "courseCredit": 3,
     "courseId": 1527,
@@ -102703,7 +102650,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 25,
+    "consumedSeat": 26,
     "courseCode": "ENG114",
     "courseCredit": 3,
     "courseId": 441,
@@ -102901,6 +102848,59 @@
     "labRoomName": null,
     "preRegLabSchedule": null,
     "preRegSchedule": "SUNDAY(2:00 PM-4:50 PM-10A-01L)"
+  },
+  {
+    "academicDegree": "UNDERGRADUATE",
+    "capacity": 38,
+    "consumedSeat": 24,
+    "courseCode": "CSE340",
+    "courseCredit": 3,
+    "courseId": 587,
+    "courseType": "THEORY",
+    "faculties": "SADI",
+    "parentSectionId": null,
+    "roomName": "09A-06C",
+    "roomNumber": "09A-06C",
+    "sectionId": 193697,
+    "sectionName": "12",
+    "sectionSchedule": {
+      "classPairId": null,
+      "classSlotId": null,
+      "finalExamDate": "2027-05-12",
+      "finalExamStartTime": "11:00:00",
+      "finalExamEndTime": "13:00:00",
+      "midExamDate": "2027-03-24",
+      "midExamStartTime": "11:00:00",
+      "midExamEndTime": "13:00:00",
+      "finalExamDetail": "May 12, 2027 11:00 am - 1:00 pm",
+      "midExamDetail": "Mar 24, 2027 11:00 am - 1:00 pm",
+      "classStartDate": "2027-01-26",
+      "classEndDate": "2027-05-04",
+      "classSchedules": [
+        {
+          "startTime": "09:30:00",
+          "endTime": "10:50:00",
+          "day": "SUNDAY"
+        },
+        {
+          "startTime": "09:30:00",
+          "endTime": "10:50:00",
+          "day": "TUESDAY"
+        }
+      ]
+    },
+    "sectionType": "OTHER",
+    "semesterSessionId": 20271,
+    "courseName": "COMPUTER ARCHITECTURE",
+    "prerequisiteCourses": "(CSE260) OR (EEE283) OR (EEE301)",
+    "labSchedules": null,
+    "labSectionId": null,
+    "labCourseCode": null,
+    "labFaculties": null,
+    "labName": null,
+    "labRoomName": null,
+    "preRegLabSchedule": null,
+    "preRegSchedule": "SUNDAY(9:30 AM-10:50 AM-09A-06C)\nTUESDAY(9:30 AM-10:50 AM-09A-06C)"
   },
   {
     "academicDegree": "UNDERGRADUATE",
@@ -103117,7 +103117,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 31,
+    "consumedSeat": 32,
     "courseCode": "BTE309",
     "courseCredit": 3,
     "courseId": 383,
@@ -103170,7 +103170,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 38,
+    "consumedSeat": 40,
     "courseCode": "BTE310",
     "courseCredit": 3,
     "courseId": 562,
@@ -103329,7 +103329,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 29,
+    "consumedSeat": 30,
     "courseCode": "BTE311",
     "courseCredit": 3,
     "courseId": 674,
@@ -103435,7 +103435,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 23,
+    "consumedSeat": 24,
     "courseCode": "MAT122",
     "courseCredit": 3,
     "courseId": 522,
@@ -103594,7 +103594,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 25,
+    "consumedSeat": 26,
     "courseCode": "BTE402",
     "courseCredit": 3,
     "courseId": 667,
@@ -105934,7 +105934,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 21,
+    "consumedSeat": 23,
     "courseCode": "ENG409",
     "courseCredit": 3,
     "courseId": 2009,
@@ -105987,7 +105987,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 33,
+    "consumedSeat": 34,
     "courseCode": "BTE307",
     "courseCredit": 3,
     "courseId": 665,
@@ -106040,7 +106040,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 25,
+    "consumedSeat": 27,
     "courseCode": "BTE308",
     "courseCredit": 3,
     "courseId": 1320,
@@ -106146,7 +106146,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 28,
+    "consumedSeat": 30,
     "courseCode": "BTE317",
     "courseCredit": 3,
     "courseId": 836,
@@ -106941,7 +106941,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 40,
-    "consumedSeat": 35,
+    "consumedSeat": 36,
     "courseCode": "BCH102",
     "courseCredit": 3,
     "courseId": 758,
@@ -107577,7 +107577,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 30,
-    "consumedSeat": 16,
+    "consumedSeat": 17,
     "courseCode": "DEV304",
     "courseCredit": 3,
     "courseId": 2629,
@@ -108107,7 +108107,7 @@
   {
     "academicDegree": "UNDERGRADUATE",
     "capacity": 30,
-    "consumedSeat": 16,
+    "consumedSeat": 17,
     "courseCode": "POL101",
     "courseCredit": 3,
     "courseId": 1525,
